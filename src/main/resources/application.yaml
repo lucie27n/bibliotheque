@@ -1,3 +1,17 @@
 spring:
   application:
     name: bibliotheque-api
+
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/pmoldb}
+    username: ${DB_USERNAME:lucie27n}
+    password: ${DB_PASSWORD:dbpa55}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+
+server:
+  port: 8080
