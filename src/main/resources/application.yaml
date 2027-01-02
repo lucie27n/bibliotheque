@@ -13,5 +13,9 @@ spring:
       minimum-idle: 2
       connection-timeout: 30000
 
+  sql:
+    init:
+      mode: always
+
 server:
   port: 8080
